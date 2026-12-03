@@ -7,20 +7,19 @@ To implement Huffman coding to compress the data using Python.
 
 ## Algorithm:
 ### Step1:
-<br>Read the input string from the user and calculate the frequency of occurrence of each unique character.
-
+Read the input string from the user and calculate the frequency of occurrence of each unique character.
 
 ### Step2:
-<br>Create leaf nodes for each character containing the character and its frequency, and store them in a list sorted in ascending order of frequency.
+Create leaf nodes for each character containing the character and its frequency, and store them in a list sorted in ascending order of frequency.
 
 ### Step3:
-<br>Extract the two nodes with the smallest frequencies and combine them into a new internal parent node whose frequency equals the sum of the two child frequencies.
+Extract the two nodes with the smallest frequencies and combine them into a new internal parent node whose frequency equals the sum of the two child frequencies.
 
 ### Step4:
-<br>Repeat Step 3 until only one root node remains, forming the complete Huffman Tree.
+Repeat Step 3 until only one root node remains, forming the complete Huffman Tree.
 
 ### Step5:
-<br>Traverse the Huffman Tree from the root to each leaf node—assigning '0' for every left branch and '1' for every right branch—and print each character along with its generated Huffman code.
+Traverse the Huffman Tree from the root to each leaf node—assigning '0' for every left branch and '1' for every right branch—and print each character along with its generated Huffman code.
 
  
 ## Program:
