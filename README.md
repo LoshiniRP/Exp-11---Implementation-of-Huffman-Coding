@@ -1,4 +1,4 @@
-# Huffman-Coding
+# Exp 11 - Huffman-Coding
 ## Aim
 To implement Huffman coding to compress the data using Python.
 
